@@ -1,0 +1,35 @@
+name: MDAX Drift Daily
+on:
+  schedule:
+    - cron: "5 16 * * 1-5"   # 16:05 UTC = 17:05 CET on weekdays (post-XETRA close)
+  workflow_dispatch:
+jobs:
+  daily:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Cache data
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/raw
+            data/processed
+            models
+          key: mdax-drift-data-${{ github.run_id }}
+          restore-keys: mdax-drift-data-
+      - run: python main.py fetch
+      - run: python main.py news
+      - run: python main.py features
+      - name: Train only if model missing
+        run: |
+          if [ ! -f models/models.joblib ]; then python main.py train; fi
+      - run: python main.py predict
+      - name: Commit latest trades
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/latest_trades.csv || true
+          git diff --quiet && git diff --staged --quiet || git commit -m "daily signals $(date -u +%F)" && git push

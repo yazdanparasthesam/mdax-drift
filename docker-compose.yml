@@ -1,0 +1,26 @@
+services:
+  pipeline:
+    build: .
+    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports", "./storage:/app/storage"]
+    command: python main.py run_all
+  daily:
+    build: .
+    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports", "./storage:/app/storage"]
+    command: python main.py predict
+  simulate:
+    build: .
+    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports"]
+    command: python main.py simulate
+  report:
+    build: .
+    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports"]
+    command: python main.py report
+  ui:
+    build: .
+    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports"]
+    ports: ["8501:8501"]
+    command: streamlit run dashboard/app.py --server.port=8501 --server.address=0.0.0.0
+  daily-cron:
+    build: .
+    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports", "./storage:/app/storage"]
+    entrypoint: ["sh","-c","while true; do python main.py predict; sleep 86400; done"]

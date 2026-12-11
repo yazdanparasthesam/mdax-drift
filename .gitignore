@@ -1,0 +1,12 @@
+data/
+models/
+storage/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+reports/*.csv
+reports/*.json
+reports/*.png
+!reports/.gitkeep
+!models/.gitkeep
