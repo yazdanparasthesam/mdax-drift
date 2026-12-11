@@ -1,0 +1,743 @@
+universe:
+  ADS.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Sports
+  ALV.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Insurance
+  BAS.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Chemicals
+  BAYN.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Pharma
+  BEI.DE:
+    exchange: XETRA
+    index: DAX
+    sector: ConsumerChem
+  BMW.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Auto
+  CON.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Industrial
+  DB1.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Exchange
+  DBK.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Banking
+  DHL.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Logistics
+  DTE.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Telecom
+  ENR.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Utilities
+  EOAN.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Utilities
+  EVK.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Healthcare
+  FRE.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Biotech
+  HEI.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Industrial
+  HEN3.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Consumer
+  IFX.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Semis
+  KBX.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Construction
+  LIN.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Chemicals
+  MBG.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Auto
+  MRK.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Pharma
+  MTX.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Aerospace
+  MUV2.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Insurance
+  PAH3.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Auto
+  PSM.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Consumer
+  QIA.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Chemicals
+  RHM.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Defence
+  RWE.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Utilities
+  SAP.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Software
+  SRT3.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Auto
+  SIE.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Industrial
+  SY1.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Apparel
+  VNA.DE:
+    exchange: XETRA
+    index: DAX
+    sector: RealEstate
+  VOW3.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Auto
+  ZAL.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Ecommerce
+  SHL.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Medtech
+  P911.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Auto
+  CBK.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Banking
+  FME.DE:
+    exchange: XETRA
+    index: DAX
+    sector: Healthcare
+  AIXA.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Semis
+  AFX.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Medical
+  BOSS.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Apparel
+  BNR.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Distribution
+  BYW6.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Pharma
+  DMP.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Medtech
+  DTG.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: DockLogistics
+  DUE.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Utilities
+  DWS.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: AssetMgmt
+  EVD.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: IT_Services
+  EVT.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Biotech
+  FPE3.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Industrial
+  FRA.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Airport
+  G1A.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: RealEstate
+  G24.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Retail
+  GBF.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Industrial
+  GXI.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Software
+  HFG.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: FoodDelivery
+  HLE.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Leisure
+  HNR1.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Insurance
+  HOT.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Hotels
+  JUN3.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Software
+  KRN.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Industrial
+  KWS.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Agri
+  LEG.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: RealEstate
+  LHA.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Airlines
+  LXS.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Semis
+  NDA.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Ecommerce
+  NEM.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Software
+  PBB.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Banking
+  RAA.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Software
+  RHK.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Healthcare
+  SAX.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Software
+  SDF.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Chemicals
+  SGL.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Materials
+  TEG.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: RealEstate
+  TLX.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Insurance
+  WAF.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Semis
+  WCH.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Chemicals
+  ZIL2.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Construction
+  SZU.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Industrial
+  TKA.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Industrial
+  DEQ.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Renewable
+  GMM.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: AutoSupplier
+  FIE.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Pharma
+  HLAG.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Shipping
+  RRTL.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Media
+  PUM.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Apparel
+  KGX.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Logistics
+  FTK.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Banking
+  FPE.DE:
+    exchange: XETRA
+    index: MDAX
+    sector: Industrial
+  1U1.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Hosting
+  BC8.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Software
+  COK.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Software
+  DRW3.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Software
+  ELG.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Medtech
+  ILM1.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Medtech
+  JEN.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Optics
+  NDX1.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Biotech
+  S92.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Semis
+  SFQ.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Solar
+  SIX2.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Payments
+  SMHN.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Semis
+  UTDI.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Telecom
+  V3V.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: Medtech
+  ADV.DE:
+    exchange: XETRA
+    index: TECDAX
+    sector: IT_Services
+  AAD.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Industrial
+  BDT.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Software
+  CEC.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Media
+  DBAN.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Telecom
+  DEZ.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Utilities
+  EKT.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Telecom
+  FNTN.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Telecom
+  GFT.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: IT_Services
+  GIL.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Retail
+  HABA.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Toys
+  HAW.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Industrial
+  HEN.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Industrial
+  HHFA.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Logistics
+  HPHA.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Pharma
+  HRPK.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Ports
+  INH.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Industrial
+  IOS.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Industrial
+  JST.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Machinery
+  LPK.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Machinery
+  MLP.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Financial
+  MOH.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Retail
+  PAT.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Software
+  SBS.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Software
+  ST5.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Software
+  SZG.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Steel
+  TTK.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: RealEstate
+  TUI1.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Travel
+  VIB3.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: RealEstate
+  VOS.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: AutoSupplier
+  WAC.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Chemicals
+  WEW.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Logistics
+  CRIN.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: IT_Services
+  WSU.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Software
+  ANDR.VI:
+    exchange: VIE
+    index: VIE
+    sector: Industrial
+  VER.VI:
+    exchange: VIE
+    index: VIE
+    sector: Utilities
+  VIG.VI:
+    exchange: VIE
+    index: VIE
+    sector: Insurance
+  VOE.VI:
+    exchange: VIE
+    index: VIE
+    sector: Steel
+  WIE.VI:
+    exchange: VIE
+    index: VIE
+    sector: Industrial
+  ATS.VI:
+    exchange: VIE
+    index: VIE
+    sector: Industrial
+  CAI.VI:
+    exchange: VIE
+    index: VIE
+    sector: RealEstate
+  EBS.VI:
+    exchange: VIE
+    index: VIE
+    sector: Banking
+  RBI.VI:
+    exchange: VIE
+    index: VIE
+    sector: Banking
+  SBO.VI:
+    exchange: VIE
+    index: VIE
+    sector: Oil
+  UQA.VI:
+    exchange: VIE
+    index: VIE
+    sector: Insurance
+  OMV.VI:
+    exchange: VIE
+    index: VIE
+    sector: Oil
+  POST.VI:
+    exchange: VIE
+    index: VIE
+    sector: Logistics
+  FACC.VI:
+    exchange: VIE
+    index: VIE
+    sector: Aerospace
+  LNZ.VI:
+    exchange: VIE
+    index: VIE
+    sector: Chemicals
+  PAL.VI:
+    exchange: VIE
+    index: VIE
+    sector: Industrial
+  KWS.VI:
+    exchange: VIE
+    index: VIE
+    sector: Industrial
+  NESN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Food
+  UBSG.SW:
+    exchange: SIX
+    index: SWX
+    sector: Banking
+  ZURN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Insurance
+  ABBN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Industrial
+  SREN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Insurance
+  CFR.SW:
+    exchange: SIX
+    index: SWX
+    sector: Luxury
+  SIKA.SW:
+    exchange: SIX
+    index: SWX
+    sector: Chemicals
+  ALC.SW:
+    exchange: SIX
+    index: SWX
+    sector: Chemicals
+  GIVN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Luxury
+  GEBN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Medical
+  SOON.SW:
+    exchange: SIX
+    index: SWX
+    sector: Medical
+  SCMN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Logistics
+  ADEN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Luxury
+  KNIN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Tech
+  HOLN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Consumer
+  PGHN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Luxury
+  SLHN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Hotels
+  BAER.SW:
+    exchange: SIX
+    index: SWX
+    sector: Banking
+  CLN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Luxury
+  LISN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Banking
+  NOVN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Pharma
+  AAG.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: Industrial
+  BFSA.DE:
+    exchange: XETRA
+    index: SDAX
+    sector: AutoSupplier
+  VBSN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Tech
+  COTN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Software
+  TEMN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Tech
+  PSPN.SW:
+    exchange: SIX
+    index: SWX
+    sector: Software
+  AMS.SW:
+    exchange: SIX
+    index: SWX
+    sector: Semis
+  UHR.SW:
+    exchange: SIX
+    index: SWX
+    sector: Luxury
+start_date: '2000-01-01'
+hold_days: 40

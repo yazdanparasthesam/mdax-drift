@@ -1,0 +1,16 @@
+{
+  "train_rows": 726089,
+  "val_rows": 138690,
+  "test_rows": 185019,
+  "train_start": "2000-12-20",
+  "train_end": "2019-12-30",
+  "val_start": "2020-01-02",
+  "val_end": "2022-12-30",
+  "test_start": "2023-01-02",
+  "test_end": "2026-12-11",
+  "n_tickers": 185,
+  "n_features": 142,
+  "target_positive_rate_train": 0.4131421905579068,
+  "target_positive_rate_val": 0.40920037493690964,
+  "target_positive_rate_test": 0.4163518341359536
+}
