@@ -2,8 +2,8 @@ __pycache__/
 *.pyc
 .venv/
 .DS_Store
-reports/*.csv
-reports/*.json
-reports/*.png
+.pytest_cache/
+.env
 !reports/.gitkeep
+!data/.gitkeep
 !models/.gitkeep
