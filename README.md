@@ -6,8 +6,7 @@
 [![pytest](https://img.shields.io/badge/pytest-25%20passed-brightgreen.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT/)
 
-> **Capstone Project 2 — DataTalksClub Stock Market Analytics Zoomcamp 2026**
-> *Author: Yazdan Parast Hesam*
+> *Author: Hesam Yazdanparast *
 
 ---
 
@@ -447,6 +446,6 @@ mdax-drift/
 
 ## 📜 License & Acknowledgements
 
-MIT License. Developed for the DataTalksClub Stock Market Analytics Zoomcamp (Alexey Grigorev). Market data by Yahoo Finance & FRED. German ad-hoc disclosures from DGAP/EQS public RSS feeds. German financial sentiment dictionary inspired by Loughran-McDonald, adapted to German financial vocabulary.
+MIT License. Market data by Yahoo Finance & FRED. German ad-hoc disclosures from DGAP/EQS public RSS feeds. German financial sentiment dictionary inspired by Loughran-McDonald, adapted to German financial vocabulary.
 
 > *This project is for educational purposes only and does not constitute investment advice. Algorithmic trading involves risk of loss; past simulated performance is not indicative of future results. Tax rates are illustrative — consult a German Steuerberater before live trading.*
