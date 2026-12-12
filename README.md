@@ -6,10 +6,9 @@
 [![pytest](https://img.shields.io/badge/pytest-25%20passed-brightgreen.svg)](tests/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT/)
 
-> **Capstone Project 2 — DataTalksClub Stock Market Analytics Zoomcamp 2026**
-> *Author: Yazdan Parast Hesam*
+> *Author: Hesam Yazdanparast*
 
-Project developed as a capstone for the **Stock Market Analytics Zoomcamp (2026)**. The goal is to apply data engineering, financial NLP, and machine learning techniques to build a reproducible pipeline — from market data ingestion through trading-strategy simulation and daily automation — focused on **German mid-cap equities (MDAX/TecDAX/SDAX)** traded on XETRA. This project exploits a documented structural inefficiency: the German-language disclosure lag. This project is strictly educational and does not constitute investment advice.
+Project developed as a comprehensive project. The goal is to apply data engineering, financial NLP, and machine learning techniques to build a reproducible pipeline — from market data ingestion through trading-strategy simulation and daily automation — focused on **German mid-cap equities (MDAX/TecDAX/SDAX)** traded on XETRA. This project exploits a documented structural inefficiency: the German-language disclosure lag. This project is strictly educational and does not constitute investment advice.
 
 ## Summary
 
