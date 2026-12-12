@@ -705,6 +705,6 @@ It demonstrates how to apply Data Engineering + NLP + Machine Learning + Quantit
 
 ## 📜 License & Acknowledgements
 
-MIT License. Developed for the DataTalksClub Stock Market Analytics Zoomcamp (Alexey Grigorev). Market data by Yahoo Finance & FRED. German ad-hoc disclosures from DGAP/EQS public RSS feeds. German financial sentiment dictionary inspired by Loughran-McDonald, adapted to German financial vocabulary.
+MIT License. Market data by Yahoo Finance & FRED. German ad-hoc disclosures from DGAP/EQS public RSS feeds. German financial sentiment dictionary inspired by Loughran-McDonald, adapted to German financial vocabulary.
 
 > *This project is for educational purposes only and does not constitute investment advice. Algorithmic trading involves risk of loss; past simulated performance is not indicative of future results. Tax rates are illustrative — consult a German Steuerberater before live trading.*
