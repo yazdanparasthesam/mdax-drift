@@ -1,7 +1,14 @@
 #!/usr/bin/env bash
-# Example cron wrapper: runs daily at 17:05 CET on weekdays
-# crontab:  5 17 * * 1-5  /path/to/mdax-drift/ops/run.sh >> /var/log/mdax_drift.log 2>&1
+# Convenience wrapper for cron / docker hosts.
+# Usage: ops/run.sh [full|daily]
+# Cron example (17:05 CET weekdays):
+#   5 17 * * 1-5  /path/to/mdax-drift/ops/run.sh daily >> /var/log/mdax_drift.log 2>&1
 set -euo pipefail
 cd "$(dirname "$0")/.."
-source venv/bin/activate 2>/dev/null || true
-python main.py predict
+MODE="${1:-daily}"
+if [ "$MODE" = "full" ]; then
+    python main.py run_all
+    python main.py report
+else
+    python main.py predict
+fi
