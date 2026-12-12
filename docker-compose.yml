@@ -1,26 +1,78 @@
+version: "3.9"
 services:
   pipeline:
-    build: .
-    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports", "./storage:/app/storage"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./storage:/app/storage
+      - ./models:/app/models
+      - ./reports:/app/reports
+    env_file:
+      - .env
     command: python main.py run_all
+
   daily:
-    build: .
-    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports", "./storage:/app/storage"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./storage:/app/storage
+      - ./models:/app/models
+      - ./reports:/app/reports
+    env_file:
+      - .env
     command: python main.py predict
+
   simulate:
-    build: .
-    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+    env_file:
+      - .env
     command: python main.py simulate
+
   report:
-    build: .
-    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+    env_file:
+      - .env
     command: python main.py report
+
   ui:
-    build: .
-    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports"]
-    ports: ["8501:8501"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./reports:/app/reports
+    env_file:
+      - .env
+    ports:
+      - "8501:8501"
     command: streamlit run dashboard/app.py --server.port=8501 --server.address=0.0.0.0
+
   daily-cron:
-    build: .
-    volumes: ["./data:/app/data", "./models:/app/models", "./reports:/app/reports", "./storage:/app/storage"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    volumes:
+      - ./data:/app/data
+      - ./storage:/app/storage
+      - ./models:/app/models
+      - ./reports:/app/reports
+    env_file:
+      - .env
     entrypoint: ["sh","-c","while true; do python main.py predict; sleep 86400; done"]
